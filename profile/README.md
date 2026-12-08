@@ -2,7 +2,7 @@
 
 **An open benchmark of AI code review tools, LLM judges and static analysis on the failures of AI coding agents.**
 
-[saica.ai](https://saica.ai) · [Leaderboard](https://saica.ai/) · [Findings](https://saica.ai/findings/) · [Benchmark](https://saica.ai/benchmark/) · [Failure modes](https://saica.ai/failure-modes/) · [Tools](https://saica.ai/tools/) · [Results JSON](https://saica.ai/bench/results.json) · [Code and data](https://github.com/vasylrakivnenko/SAICA-Bench)
+[saica.ai](https://saica.ai) · [Leaderboard](https://saica.ai/) · [Findings](https://saica.ai/findings/) · [Benchmark](https://saica.ai/benchmark/) · [Failure modes](https://saica.ai/failure-modes/) · [Tools](https://saica.ai/tools/) · [Results JSON](https://saica.ai/bench/results.json) · [Code and data](https://github.com/SAICA-Bench/SAICA-Bench)
 
 AI coding agents such as Claude Code, Codex, Cursor and GitHub Copilot are now used to start more than 40% of pull requests on GitHub. Who checks their work? SAICA-Bench gives every reviewer the same labelled samples of AI-generated code, each one bad or clean. It scores each reviewer by **J = TPR − FPR**, the share of bad samples it flags minus the share of clean samples it flags. Each score comes with a 95% interval and the **cost per 1,000 reviews**.
 
@@ -40,10 +40,10 @@ There are 7,339 samples:
 ## Also in this project
 
 - **SAICA-KG:** a catalog of 11 failure modes and 49 supervision tools, with a tool recommender.
-- **Claude Code plugin:** the `saica-supervise` skill reminds a coding agent what to check before edits, dependency changes and "done" claims ([install](https://github.com/vasylrakivnenko/SAICA-Bench#install-in-your-ai-coding-agent)).
+- **Claude Code plugin:** the `saica-supervise` skill reminds a coding agent what to check before edits, dependency changes and "done" claims ([install](https://github.com/SAICA-Bench/SAICA-Bench#install-in-your-ai-coding-agent)).
 
 ## Use and cite
 
-The code is licensed under Apache-2.0, and our data and results under CC BY 4.0. Results are versioned, so cite them by version ([CITATION.cff](https://github.com/vasylrakivnenko/SAICA-Bench/blob/main/CITATION.cff)).
+The code is licensed under Apache-2.0, and our data and results under CC BY 4.0. Results are versioned, so cite them by version ([CITATION.cff](https://github.com/SAICA-Bench/SAICA-Bench/blob/main/CITATION.cff)).
 
 Built by Vasyl Rakivnenko (Stanford University). [Contact](https://saica.ai/about/#contact).
